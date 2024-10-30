@@ -10,6 +10,8 @@
 ##### Ime tima: TickEx
 
 ##### Nastavnik: Vlado Sruk
+##### Asistent: Ivan Lovrić
+
 
 
 
