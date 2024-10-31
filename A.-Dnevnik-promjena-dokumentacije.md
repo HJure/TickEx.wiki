@@ -1,7 +1,7 @@
 | Rev. | Opis promjene/dodatka | Autori  | Datum      |
 | ---- |:--------------------- |:------- |:---------- |
 |  0.1 | Napravljen predložak  |Karlo Bašić| 27.10.2024 |
-|  0.2 |                       |         |            |
+|  0.2 | Opisana baza podataka s prikladnim slikama                      |Karlo Bašić i Jure Herceg         |31.10.2024.            |
 |      |                       |         |            |  
 |      |                       |         |            |  
 |      |                       |         |            |  
