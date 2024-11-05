@@ -2,8 +2,8 @@
 | ---- |:--------------------- |:------- |:---------- |
 |  0.1 | Napravljen predložak  |Karlo Bašić| 27.10.2024 |
 |  0.2 | Opisana baza podataka s prikladnim slikama                      |Karlo Bašić i Jure Herceg         |31.10.2024.            |
-|  0.3 | Napisao sve funkcionalne zahtjeve                   |  Jure Herceg       |  5.11. 2024.           |  
-|      |                       |         |            |  
+|  0.3 | Napisao sve funkcionalne zahtjeve                   |  Jure Herceg       |  5.11.2024.           |  
+|  0.4 | Dodao UC i sekvencijske dijagrame                       | Jure Herceg        | 5.11.2024           |  
 |      |                       |         |            |  
 |      |                       |         |            |
 
