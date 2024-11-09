@@ -4,7 +4,7 @@
 |  0.2 | Opisana baza podataka s prikladnim slikama                      |Karlo Bašić i Jure Herceg         |31.10.2024.            |
 |  0.3 | Napisao sve funkcionalne zahtjeve                   |  Jure Herceg       |  5.11.2024.           |  
 |  0.4 | Dodao UC i sekvencijske dijagrame                       | Jure Herceg        | 5.11.2024           |  
-|      |                       |         |            |  
+|  0.5 | Dovršio stranicu 2. Analiza zahtjeva                      | Jure Herceg        | 9.11.2024            |  
 |      |                       |         |            |
 
 
