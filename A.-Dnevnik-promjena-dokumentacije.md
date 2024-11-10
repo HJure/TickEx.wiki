@@ -5,7 +5,7 @@
 |  0.3 | Napisao sve funkcionalne zahtjeve                   |  Jure Herceg       |  5.11.2024.           |  
 |  0.4 | Dodao UC i sekvencijske dijagrame                       | Jure Herceg        | 5.11.2024           |  
 |  0.5 | Dovršio stranicu 2. Analiza zahtjeva                      | Jure Herceg        | 9.11.2024            |  
-|      |                       |         |            |
+|  0.6 | Dijagram razreda                      | Karlo Bašić        | 10.11.2024           |  
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
