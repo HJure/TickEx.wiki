@@ -7,6 +7,7 @@
 |  0.5 | Dovršio stranicu 2. Analiza zahtjeva                      | Jure Herceg        | 9.11.2024            |  
 |  0.6 | Dijagram razreda                      | Karlo Bašić        | 10.11.2024           |  
 |  0.7 | Opis projekta i arhitektura sustava                      | Jure Herceg i David Kovčo     | 11.11.2024           |  
+|  0.8 | Dodao licencu, readme, code of conduct                | Jure Herceg    | 12.11.2024           |  
 
 
 * ovo treba biti vidljivo u samoj dinamici promjena repozitorija
