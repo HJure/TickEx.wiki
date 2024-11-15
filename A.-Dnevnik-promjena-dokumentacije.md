@@ -8,4 +8,4 @@
 |  0.6 | Dijagram razreda                      | Karlo Bašić        | 10.11.2024           |  
 |  0.7 | Opis projekta i arhitektura sustava                      | Jure Herceg i David Kovčo     | 11.11.2024           |  
 |  0.8 | Dodao licencu, readme, code of conduct                | Jure Herceg    | 12.11.2024           |  
-|  0.9 | Dovršio stranicu 4. Specifikacija zahtjeva sustava, pregledao, uredio i stilizirao ostale stranice            | Jure Herceg    | 14.11.2024  |         |  1.0 | Dovršena arhitektura , napravljena revizija | Karlo Bašić  | 15.11.2024.  |
+|  0.9 | Dovršio stranicu 4. Specifikacija zahtjeva sustava, pregledao, uredio i stilizirao ostale stranice            | Jure Herceg    | 14.11.2024  |         |  1.0 | Dovršena arhitektura , napravljena revizija | Karlo Bašić  | 15.11.2024.  |  
