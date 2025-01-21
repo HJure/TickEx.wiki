@@ -1,4 +1,4 @@
-# Dokumentacija Tehnologija i Alata za Razvoj Aplikacije
+# Dokumentacija tehnologija i alata za razvoj aplikacije
 
 ## 1. Programski jezici
 
