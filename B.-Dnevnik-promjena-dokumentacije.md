@@ -10,3 +10,6 @@
 |  0.8 | Dodao licencu, readme, code of conduct                | Jure Herceg    | 12.11.2024           |  
 |  0.9 | Dovršio stranicu 4. Specifikacija zahtjeva sustava, pregledao, uredio i stilizirao ostale stranice            | Jure Herceg    | 14.11.2024  |   
 |  1.0 | Dovršena arhitektura , napravljena revizija | Karlo Bašić  | 15.11.2024.  |  
+|  1.1 | Dovršena 7. stranica wiki-ja (Tehnologije za implementaciju aplikacije) | Ivan Đurić  | 21.1.2025.  |  
+|  1.2 | Dovršen dijagram aktivnosti i dijagram stanja | Jure Herceg  | 22.1.2025.  |  
+|  1.3 | Dovršen dijagram baze podataka | Karlo Bašić  | 23.1.2025.  |  
