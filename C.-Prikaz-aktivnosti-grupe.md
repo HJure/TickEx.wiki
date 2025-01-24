@@ -60,39 +60,39 @@
 * Prisustvovali: K.Bašić, L.Barišić, D.Kovčo, I.Đurić, J.Herceg 
 * Teme sastanka:  
 > Revizija dosad napisanog koda  
-Dodjela zadataka:
-> K. Bašić: Brisanje karata s mogućnošću vraćanja 
-> L. Barišić: Intuitivnije sučelje 
-> D. Kovčo: Spajanje s vremenskom prognozom 
-> I. Đurić: Kupnja ulaznica, ocjenjivanje korisnika 
-> J. Herceg: Označavanje karata sa sviđa mi se 
-> I. Zečević: Uređivanje izgleda ulaznica 
+Dodjela zadataka:  
+> K. Bašić: Brisanje karata s mogućnošću vraćanja  
+> L. Barišić: Intuitivnije sučelje  
+> D. Kovčo: Spajanje s vremenskom prognozom  
+> I. Đurić: Kupnja ulaznica, ocjenjivanje korisnika  
+> J. Herceg: Označavanje karata sa sviđa mi se  
+> I. Zečević: Uređivanje izgleda ulaznica  
 
 7. sastanak
 * Datum: 16. prosinca 2024.  
 * Prisustvovali: K.Bašić, L.Barišić, I.Đurić, J.Herceg, I.Zečević  
 * Teme sastanka:  
 > Revizija dosad napisanog koda  
-Dodjela zadataka:
-> K. Bašić: Funkcionalnost razmjena
-> L. Barišić: Stranica za razmjenu, prikaz lanaca razmjene
-> D. Kovčo: Spajanje sa servisom za izvođače
-> I. Đurić: Funkcionalnost aukcije
-> J. Herceg: Istekle ulaznice, notifikacije korisniku za zainteresirane događaje
-> I. Zečević: Stranica za aukciju
+Dodjela zadataka:  
+> K. Bašić: Funkcionalnost razmjena  
+> L. Barišić: Stranica za razmjenu, prikaz lanaca razmjene  
+> D. Kovčo: Spajanje sa servisom za izvođače  
+> I. Đurić: Funkcionalnost aukcije  
+> J. Herceg: Istekle ulaznice, notifikacije korisniku za zainteresirane događaje  
+> I. Zečević: Stranica za aukciju  
 
 8. sastanak
 * Datum: 7. siječnja 2025.  
 * Prisustvovali: K.Bašić, L.Barišić, I.Đurić, D.Kovčo, I.Zečević  
 * Teme sastanka:  
 > Revizija dosad napisanog koda  
-Dodjela zadataka:
-> K. Bašić: Prihvaćanje / odbijanje ponuda unutar vremenskog perioda 
-> L. Barišić: Filtriranje oglasa 
-> D. Kovčo: Stranica za admina, deaktivacija profila 
-> I. Đurić: Prijavljivanje korisnika 
-> J. Herceg: Dijagram stanja, dijagram aktivnosti, dijagram komponenata, dijagram razmještaja
-> I. Zečević: Uređivanje oglasa 
+Dodjela zadataka:  
+> K. Bašić: Prihvaćanje / odbijanje ponuda unutar vremenskog perioda  
+> L. Barišić: Filtriranje oglasa  
+> D. Kovčo: Stranica za admina, deaktivacija profila  
+> I. Đurić: Prijavljivanje korisnika  
+> J. Herceg: Dijagram stanja, dijagram aktivnosti, dijagram komponenata, dijagram razmještaja  
+> I. Zečević: Uređivanje oglasa  
 
 # Plan rada
 
@@ -100,8 +100,7 @@ Dodjela zadataka:
 ![image](https://github.com/user-attachments/assets/9a0c139b-e05c-47e2-942e-d93431b75a1a)
 
 2. ciklus:
-
- 
+![image](https://github.com/user-attachments/assets/9416849b-46cb-4c0a-9c90-9b662c380246)
 
 # Tablica aktivnosti
 
