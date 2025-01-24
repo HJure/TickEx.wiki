@@ -126,9 +126,9 @@ Dodjela zadataka:
 | Zaključak i budući rad            |             |       2        |            |             |             |             | 
 | Popis literature                  |             |               |            |             |             |             | 
 | Spajanje s bazom podataka         |             |               |            |             |      20     |             | 
-| Izrada prezentacije               |             |               |            |             |             |             | 
-| Frontend                          |             |       70      |     15     |3             |             |    30      | 
-| Backend                           |30             |       20       |     55     |15             |      20     |           | 
+| Izrada prezentacije               |             |               |            |             |             |     4        | 
+| Frontend                          |             |       70      |     15     |3             |             |    60      | 
+| Backend                           |30             |       20       |     55     |15             |      20     |   1        | 
 | Puštanje aplikacija u pogon       |12             |               |            | 3            |             |          | 
 
 
