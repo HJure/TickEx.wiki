@@ -66,17 +66,17 @@
 |-----------------------------------|-------------|---------------|------------|-------------|-------------|-------------|--------------|  
 | Upravljanje projektom             |10           |       5       |            |7            |      5      |             |              |  
 | Opis projektnog zadatka           |             |               |            |2            |             |             |              |  
-| Funkcionalni zahtjevi             |             |               |            |2            |             |             |              |  
-| Opis pojedinih obrazaca           |             |               |            |3            |             |             |              |  
+| Funkcionalni zahtjevi             |             |               |            |3            |             |             |              |  
+| Opis pojedinih obrazaca           |             |               |            |4            |             |             |              |  
 | Dijagram obrazaca                 |             |               |            |3            |             |             |              |  
-| Sekvencijski dijagrami            |             |               |            |1            |             |             |              |  
+| Sekvencijski dijagrami            |             |               |            |2            |             |             |              |  
 | Opis ostalih zahtjeva             |             |               |            |1            |             |             |              |  
 | Arhitektura i dizajn sustava      |1             |               |            |1            |      5      |             |              |  
 | Baza podataka                     |4            |               |            |1            |             |             |              |  
 | Dijagram razreda                  |3            |               |            |             |             |             |              |  
-| Dijagram stanja                   |             |               |            |             |             |             |              |  
-| Dijagram aktivnosti               |             |               |            |             |             |             |              |  
-| Dijagram komponenti               |             |               |            |             |             |             |              |  
+| Dijagram stanja                   |             |               |            |2             |             |             |              |  
+| Dijagram aktivnosti               |             |               |            |2             |             |             |              |  
+| Dijagram komponenti               |             |               |            |2            |             |             |              |  
 | Korištene tehnologije i alati     |             |               |            |2            |             |             |              |  
 | Ispitivanje programskog rješenja  |3            |               |      2     |             |             |             |              |  
 | Upute za puštanje u pogon         |             |               |            |             |             |             |              |  
@@ -85,8 +85,8 @@
 | Popis literature                  |             |               |            |             |             |             |              |  
 | Spajanje s bazom podataka         |             |               |            |             |      20     |             |              |  
 | Izrada prezentacije               |             |               |            |             |             |             |              |  
-| Frontend                          |             |       40      |      5     |             |             |             |       30     |  
-| Backend                           |             |       5       |     35     |             |      20     |             |              |  
+| Frontend                          |             |       40      |      5     |3             |             |             |       30     |  
+| Backend                           |             |       5       |     35     |15             |      20     |             |              |  
 | Puštanje aplikacija u pogon       |12             |               |            | 3            |             |             |              |  
 
 
