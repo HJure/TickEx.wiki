@@ -137,7 +137,7 @@ Dodjela zadataka:
 
 # Dijagram pregleda promjena  
 
-![image](https://github.com/user-attachments/assets/544c13c5-7187-40a0-aa4d-454c11023785)
+![image](https://github.com/user-attachments/assets/71b85b7e-fd91-424c-bfba-92ffb45bf2c9)
 
 # Kjučni izazovi i rješenja
 
