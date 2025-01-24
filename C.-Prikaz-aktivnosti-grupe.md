@@ -85,8 +85,8 @@
 | Popis literature                  |             |               |            |             |             |             |              |  
 | Spajanje s bazom podataka         |             |               |            |             |      20     |             |              |  
 | Izrada prezentacije               |             |               |            |             |             |             |              |  
-| Frontend                          |             |       40      |     15     |3             |             |             |       30     |  
-| Backend                           |             |       5       |     55     |15             |      20     |             |              |  
+| Frontend                          |             |       60      |     15     |3             |             |             |       30     |  
+| Backend                           |             |       20       |     55     |15             |      20     |             |              |  
 | Puštanje aplikacija u pogon       |12             |               |            | 3            |             |             |              |  
 
 
