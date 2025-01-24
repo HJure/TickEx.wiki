@@ -120,15 +120,15 @@ Dodjela zadataka:
 | Dijagram aktivnosti               |             |               |            |2             |             |            | 
 | Dijagram komponenti               |             |               |            |2            |             |             | 
 | Korištene tehnologije i alati     |             |               |      5     |2            |             |             | 
-| Ispitivanje programskog rješenja  |             |               |      22    |             |             |             | 
+| Ispitivanje programskog rješenja  |             |               |      22    |             |      7       |             | 
 | Upute za puštanje u pogon         |1            |               |            |             |             |             | 
 | Prikaz aktivnosti grupe           |2            |               |            |1            |             |             | 
 | Zaključak i budući rad            |             |       2        |            |             |             |             | 
 | Popis literature                  |             |               |            |             |             |             | 
 | Spajanje s bazom podataka         |             |               |            |             |      20     |             | 
 | Izrada prezentacije               |             |               |            |             |             |     4        | 
-| Frontend                          |             |       70      |     15     |3             |             |    65      | 
-| Backend                           |30             |       20       |     55     |15             |      20     |   1        | 
+| Frontend                          |             |       70      |     15     |3             |      40       |    65      | 
+| Backend                           |30             |       20       |     55     |15             |      30     |   1        | 
 | Puštanje aplikacija u pogon       |12             |               |            | 3            |             |          | 
 
 
