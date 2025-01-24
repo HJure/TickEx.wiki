@@ -55,39 +55,82 @@
 > Revizija dosad napisanog koda  
 > Potrebno napraviti deployment i dijelove wikija  
 
+6. sastanak
+* Datum: 9. prosinca 2024.  
+* Prisustvovali: K.Bašić, L.Barišić, D.Kovčo, I.Đurić, J.Herceg 
+* Teme sastanka:  
+> Revizija dosad napisanog koda  
+Dodjela zadataka:
+> K. Bašić: Brisanje karata s mogućnošću vraćanja 
+> L. Barišić: Intuitivnije sučelje 
+> D. Kovčo: Spajanje s vremenskom prognozom 
+> I. Đurić: Kupnja ulaznica, ocjenjivanje korisnika 
+> J. Herceg: Označavanje karata sa sviđa mi se 
+> I. Zečević: Uređivanje izgleda ulaznica 
+
+7. sastanak
+* Datum: 16. prosinca 2024.  
+* Prisustvovali: K.Bašić, L.Barišić, I.Đurić, J.Herceg, I.Zečević  
+* Teme sastanka:  
+> Revizija dosad napisanog koda  
+Dodjela zadataka:
+> K. Bašić: Funkcionalnost razmjena
+> L. Barišić: Stranica za razmjenu, prikaz lanaca razmjene
+> D. Kovčo: Spajanje sa servisom za izvođače
+> I. Đurić: Funkcionalnost aukcije
+> J. Herceg: Istekle ulaznice, notifikacije korisniku za zainteresirane događaje
+> I. Zečević: Stranica za aukciju
+
+8. sastanak
+* Datum: 7. siječnja 2025.  
+* Prisustvovali: K.Bašić, L.Barišić, I.Đurić, D.Kovčo, I.Zečević  
+* Teme sastanka:  
+> Revizija dosad napisanog koda  
+Dodjela zadataka:
+> K. Bašić: Prihvaćanje / odbijanje ponuda unutar vremenskog perioda 
+> L. Barišić: Filtriranje oglasa 
+> D. Kovčo: Stranica za admina, deaktivacija profila 
+> I. Đurić: Prijavljivanje korisnika 
+> J. Herceg: Dijagram stanja, dijagram aktivnosti, dijagram komponenata, dijagram razmještaja
+> I. Zečević: Uređivanje oglasa 
+
 # Plan rada
 
+1. ciklus:
 ![image](https://github.com/user-attachments/assets/9a0c139b-e05c-47e2-942e-d93431b75a1a)
+
+2. ciklus:
+
  
 
 # Tablica aktivnosti
 
-| Aktivnost                         | Karlo Bašić | Laura Barišić | Ivan Đurić | Jure Herceg | David Kovčo | Laura Lučin | Irma Zečević |  
-|-----------------------------------|-------------|---------------|------------|-------------|-------------|-------------|--------------|  
-| Upravljanje projektom             |10           |       5       |            |7            |      5      |             |              |  
-| Opis projektnog zadatka           |             |               |            |2            |             |             |              |  
-| Funkcionalni zahtjevi             |             |               |            |3            |             |             |              |  
-| Opis pojedinih obrazaca           |             |               |            |4            |             |             |              |  
-| Dijagram obrazaca                 |             |               |            |3            |             |             |              |  
-| Sekvencijski dijagrami            |             |               |            |2            |             |             |              |  
-| Opis ostalih zahtjeva             |             |               |            |1            |             |             |              |  
-| Arhitektura i dizajn sustava      |1             |               |            |1            |      5      |             |              |  
-| Baza podataka                     |4            |               |            |1            |             |             |              |  
-| Dijagram razreda                  |3            |               |            |             |             |             |              |  
-| Dijagram stanja                   |             |               |            |2             |             |             |              |  
-| Dijagram aktivnosti               |             |               |            |2             |             |             |              |  
-| Dijagram komponenti               |             |               |            |2            |             |             |              |  
-| Korištene tehnologije i alati     |             |               |      5     |2            |             |             |              |  
-| Ispitivanje programskog rješenja  |3            |               |      22    |             |             |             |              |  
-| Upute za puštanje u pogon         |             |               |            |             |             |             |              |  
-| Dnevnik sastajanja                |1            |               |            |1            |             |             |              |  
-| Zaključak i budući rad            |             |        2      |            |             |             |             |              |  
-| Popis literature                  |             |               |            |             |             |             |              |  
-| Spajanje s bazom podataka         |             |               |            |             |      20     |             |              |  
-| Izrada prezentacije               |             |               |            |             |             |             |              |  
-| Frontend                          |             |       60      |     15     |3             |             |             |       30     |  
-| Backend                           |             |       20       |     55     |15             |      20     |             |              |  
-| Puštanje aplikacija u pogon       |12             |               |            | 3            |             |             |              |  
+| Aktivnost                         | Karlo Bašić | Laura Barišić | Ivan Đurić | Jure Herceg | David Kovčo | Irma Zečević|  
+|-----------------------------------|-------------|---------------|------------|-------------|-------------|-------------| 
+| Upravljanje projektom             |15           |       8       |   8        |7            |      7      |   5         |  
+| Opis projektnog zadatka           |             |               |            |2            |             |             | 
+| Funkcionalni zahtjevi             |             |               |            |3            |             |             | 
+| Opis pojedinih obrazaca           |             |               |            |4            |             |             | 
+| Dijagram obrazaca                 |             |               |            |3            |             |             | 
+| Sekvencijski dijagrami            |             |               |            |2            |             |             | 
+| Opis ostalih zahtjeva             |             |               |            |1            |             |             | 
+| Arhitektura i dizajn sustava      |1            |               |            |1            |      5      |             | 
+| Baza podataka                     |8            |               |            |1            |             |             | 
+| Dijagram razreda                  |4            |               |            |             |             |             | 
+| Dijagram stanja                   |             |               |            |2             |             |            | 
+| Dijagram aktivnosti               |             |               |            |2             |             |            | 
+| Dijagram komponenti               |             |               |            |2            |             |             | 
+| Korištene tehnologije i alati     |             |               |      5     |2            |             |             | 
+| Ispitivanje programskog rješenja  |             |               |      22    |             |             |             | 
+| Upute za puštanje u pogon         |1            |               |            |             |             |             | 
+| Prikaz aktivnosti grupe           |2            |               |            |1            |             |             | 
+| Zaključak i budući rad            |             |       2        |            |             |             |             | 
+| Popis literature                  |             |               |            |             |             |             | 
+| Spajanje s bazom podataka         |             |               |            |             |      20     |             | 
+| Izrada prezentacije               |             |               |            |             |             |             | 
+| Frontend                          |             |       60      |     15     |3             |             |    30      | 
+| Backend                           |30             |       20       |     55     |15             |      20     |           | 
+| Puštanje aplikacija u pogon       |12             |               |            | 3            |             |          | 
 
 
  
@@ -103,6 +146,3 @@ Glavni izazovi i rješenja:
 - Problem s autentifikacijom putem GitHuba, autentifikacija putem GitHuba nije pružala korisnički email --> prelazak na autentifikaciju putem Googlea kako bi proces bio jednostavniji  
 - Problemi u implementaciju zbog nerazumijevanja koda drugih članova tima --> na timskim sastancima svaki član tima detaljno predstavlja svoj kod  
 - Problemi rukovanja s Githubom --> proučavanje dodatnih Github tutoriala  
-
-
-
