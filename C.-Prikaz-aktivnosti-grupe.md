@@ -77,16 +77,16 @@
 | Dijagram stanja                   |             |               |            |2             |             |             |              |  
 | Dijagram aktivnosti               |             |               |            |2             |             |             |              |  
 | Dijagram komponenti               |             |               |            |2            |             |             |              |  
-| Korištene tehnologije i alati     |             |               |            |2            |             |             |              |  
-| Ispitivanje programskog rješenja  |3            |               |      2     |             |             |             |              |  
+| Korištene tehnologije i alati     |             |               |      5     |2            |             |             |              |  
+| Ispitivanje programskog rješenja  |3            |               |      22    |             |             |             |              |  
 | Upute za puštanje u pogon         |             |               |            |             |             |             |              |  
 | Dnevnik sastajanja                |1            |               |            |1            |             |             |              |  
 | Zaključak i budući rad            |             |               |            |             |             |             |              |  
 | Popis literature                  |             |               |            |             |             |             |              |  
 | Spajanje s bazom podataka         |             |               |            |             |      20     |             |              |  
 | Izrada prezentacije               |             |               |            |             |             |             |              |  
-| Frontend                          |             |       40      |      5     |3             |             |             |       30     |  
-| Backend                           |             |       5       |     35     |15             |      20     |             |              |  
+| Frontend                          |             |       40      |     15     |3             |             |             |       30     |  
+| Backend                           |             |       5       |     55     |15             |      20     |             |              |  
 | Puštanje aplikacija u pogon       |12             |               |            | 3            |             |             |              |  
 
 
