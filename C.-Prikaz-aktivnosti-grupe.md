@@ -81,7 +81,7 @@
 | Ispitivanje programskog rješenja  |3            |               |      22    |             |             |             |              |  
 | Upute za puštanje u pogon         |             |               |            |             |             |             |              |  
 | Dnevnik sastajanja                |1            |               |            |1            |             |             |              |  
-| Zaključak i budući rad            |             |               |            |             |             |             |              |  
+| Zaključak i budući rad            |             |        2      |            |             |             |             |              |  
 | Popis literature                  |             |               |            |             |             |             |              |  
 | Spajanje s bazom podataka         |             |               |            |             |      20     |             |              |  
 | Izrada prezentacije               |             |               |            |             |             |             |              |  
