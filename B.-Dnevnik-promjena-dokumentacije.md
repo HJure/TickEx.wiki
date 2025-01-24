@@ -16,5 +16,7 @@
 |  1.4 | Dovršen dijagram komponenti i razmještaja| Jure Herceg  | 23.1.2025.  |  
 |  1.5 | Dovršeno ispitivanje komponenti | Ivan Đurić  | 24.1.2025.  |  
 |  1.6 | Dovršen dijagram razreda| Karlo Bašić  | 24.1.2025.  |  
-|  1.7 | Zadnja revizija wikija, promjene i stiliziranje | Cijeli tim  | 24.1.2025.  |  
+|  1.7 | Dovršeno ispitivanje sustava| David Kovčo  | 24.1.2025.  |  
+|  1.8 | Napisan završetak| Laura Barišić  | 24.1.2025.  |  
+|  1.9 | Zadnja revizija wikija, promjene i stiliziranje | Cijeli tim  | 24.1.2025.  |  
 
