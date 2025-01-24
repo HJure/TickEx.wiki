@@ -15,5 +15,6 @@
 |  1.3 | Dovršen dijagram baze podataka | Karlo Bašić  | 23.1.2025.  |  
 |  1.4 | Dovršen dijagram komponenti i razmještaja| Jure Herceg  | 23.1.2025.  |  
 |  1.5 | Dovršeno ispitivanje komponenti | Ivan Đurić  | 24.1.2025.  |  
-|  1.4 | Dovršen dijagram razreda| Karlo Bašić  | 24.1.2025.  |  
+|  1.6 | Dovršen dijagram razreda| Karlo Bašić  | 24.1.2025.  |  
+|  1.7 | Zadnja revizija wikija, promjene i stiliziranje | Cijeli tim  | 24.1.2025.  |  
 
