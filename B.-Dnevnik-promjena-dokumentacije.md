@@ -13,3 +13,5 @@
 |  1.1 | Dovršena 7. stranica wiki-ja (Tehnologije za implementaciju aplikacije) | Ivan Đurić  | 21.1.2025.  |  
 |  1.2 | Dovršen dijagram aktivnosti i dijagram stanja | Jure Herceg  | 22.1.2025.  |  
 |  1.3 | Dovršen dijagram baze podataka | Karlo Bašić  | 23.1.2025.  |  
+|  1.4 | Dovršen dijagram komponenti i razmještaja| Jure Herceg  | 23.1.2025.  |  
+
